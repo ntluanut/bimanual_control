@@ -19,6 +19,7 @@ value="$(find mujoco_ros)/config/rosconsole.config"/>
 <include file="$(find mujoco_ros)/launch/launch_server.launch" pass_all_args="true">
   <arg name="use_sim_time" value="true" />
   <arg name="realtime" value="-1" />
+  <arg name="render_offscreen" value="true" /> 
 </include>
 
 
