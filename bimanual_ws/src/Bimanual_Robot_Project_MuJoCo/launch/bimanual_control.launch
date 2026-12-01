@@ -16,6 +16,14 @@ command="$(find xacro)/xacro $(find bimanual_robot_project_mujoco)/urdf/bimanual
 <env if="$(arg verbose)" name="ROSCONSOLE_CONFIG_FILE"
 value="$(find mujoco_ros)/config/rosconsole.config"/>
 
+<rosparam ns="/mujoco_server">
+  cam_config:
+    topdown_cam:
+      stream_type: 3
+    side_cam:
+      stream_type: 3
+</rosparam>
+
 <include file="$(find mujoco_ros)/launch/launch_server.launch" pass_all_args="true">
   <arg name="use_sim_time" value="true" />
   <arg name="realtime" value="-1" />
